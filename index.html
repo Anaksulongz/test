@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Template</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Style the header */
+header {
+  background-color: #666;
+  padding: 30px;
+  text-align: center;
+  font-size: 35px;
+  color: white;
+}
+
+/* Create two columns/boxes that floats next to each other */
+nav {
+  float: left;
+  width: 30%;
+  height: 300px; /* only for demonstration, should be removed */
+  background: #ccc;
+  padding: 20px;
+}
+
+/* Style the list inside the menu */
+nav ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+article {
+  float: left;
+  padding: 20px;
+  width: 70%;
+  background-color: #f1f1f1;
+  height: autopx; /* only for demonstration, should be removed */
+}
+
+/* Clear floats after the columns */
+section::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Style the footer */
+footer {
+  background-color: #777;
+  padding: 10px;
+  text-align: center;
+  color: white;
+}
+
+/* Responsive layout - makes the two columns/boxes stack on top of each other instead of next to each other, on small screens */
+@media (max-width: 600px) {
+  nav, article {
+    width: 100%;
+    height: auto;
+  }
+}
+</style>
+</head>
+<body>
+
+
+<header>
+  <h2>Jenis - jenis sekolah menengah  :</h2>
+</header>
+
+<section>
+  <nav>
+    <ul>
+        <li><a href="index.html">Bandar Seri Putra</a></li>
+      <li><a href="Smk.html">Bandar Baru Bangi</a></li>
+      <li><a href="Kajang.html">Kajang Utama</a></li>
+    </ul>
+  </nav>
+  
+  <article>
+    <h1>SMK Bandar Seri Putra</h1>
+    <img src="images.jpg" alt="Italian Trulli">
+    <p>Sekolah ini di tubuhkan pada 1 januari 2011.</p>
+    <p>Jumlah murid meningkat secara drastik dan kini mencapai sehingga 3000 orang pelajar</p>
+  <h2> Sejarah</h2>
+ <ul class="b">
+  <li> <p>Bandar Seri Putra yang dibangunkan oleh pemaju Bangi Heights Developments Sdn Bhd yang telah memperuntukkan tapak untuk pembinaan dua buah sekolah rendah dan dua buah sekolah menengah. SMKBSP pada awalnya dijadualkan siap pada Oktober 2009. Akibat beberapa faktor dan masalah kontraktor, kerja pembinaan hanya tamat pada Disember 2010.</p></li>
+  <li><p>Tuan Syed Ismail Syed Mohamad dan En Rozman Hj Abdul Kadir dilantik oleh Pejabat Pendidikan Daerah Hulu Langat (PPDHL) sebagai penjaga bagi memantau proses akhir pembinaan terutama dalam penyediaan sekolah untuk menerima kemasukan murid-murid sesi persekolahan 2011. 37 orang guru dihantar dalam proses penempatan guru pertama oleh PPDHL.</p></li>
+  <li><p>Sebelum pelantikan pengetua, pengurusan sekolah di bawah tanggungjawab dan kelolaan Tuan Syed Ismail sebagai Penolong Kanan, Puan Che Tom Ahmad sebagai PK Hal Ehwal Murid dan En sebagai PK Kokurikulum.</p></li>
+   <li><p>Kehadiran SMKBSP telah dinantikan sekian lama oleh bukan sahaja penduduk Bandar Seri Putra, malahan penduduk Bukit Mahkota dan Bangi Lama. Jumlah murid meningkat secara drastik dan kini mencapai sehingga 3000 orang pelajar.Sesi taklimat untuk ibu bapa dan penjaga bagi penubuhan Jawatankuasa Protem PIBG menyaksikan pelantikan Dato' Zakaria Hussin sebagai Pengerusi Jawatankuasa Protem PIBG.</p></li>
+</ul>
+ <h2>Sejarah Pengetua</h2>
+  <h3>Pengetua 1</h3>
+  <p>Puan Siti Eshah binti Salleh (11/01/2011 - 08/02/2014)</p>
+  <h3>Pengetua 2</h3>
+  <p>Puan Zaini binti Mohd Noor (24/02/2014 - 02/10/2016)</p>
+  <h3>Pengetua 3</h3>
+  <p>Puan Zaiton binti Ismail (03/10/2016 - 17/07/2018)</p>
+  <h3>Pengetua 4</h3>
+  <p>Puan Radin Hashimah binti Radin Hassan (17/07/2018 - 02/12/2022)</p>
+  <h3>Pengetua 5</h3>
+  <p>Puan Rahmah binti Husin (01/01/2023 - 03/05/2024)</p>
+  <h3>Pengetua 6</h3>
+  <p>Puan Wan Norma binti Wan Pi (06/05/2024 - kini)</p>
+  <h2>Misi dan visi</h2>
+  <ul class="b">
+  <li><p>Misi sekolah ialah melestarikan sistem pendidikan yang berkualiti untuk membangunkan potensi individu bagi memenuhi aspirasi negara</p></li>
+  <li><p>Visi sekolah ialah Pendidikan berkualiti, Insan terdidik, Negara sejahtera</p></li>
+  </ul>
+  <h2>Pencapaian</h2>
+<p>Sekolah ini cemerlang dalam Badan Beruniform Pengakap,PBSM dan Silat.Guru Penasihat Pengakap ialah Pn.Naida Mohd Salleh,Pn.Noor Azura.Pn.Erdeywana Faridda selaku Ketua Penasihat PBSM dan Pn Noraizah sebagai Pegawai Teknik.Sementara itu, Silat pula dibimbing oleh Pn Faridah Abu Bakar,Pn.Mazirah dan Pn Suria Mohd Salleh.Pasukan Silat telah berjaya merangkul 2 pingat emas,2 perak dan 1 gangsa di Kejohanan Seni Silat MSSD Hulu Langat 2019 di bawah bimbingan Jurulatih En.Mohd Khairul bin Kamarulzaman.</p>
+<p>Manakala,bagi badan beruniform Pengakap,Salah seorang pelajar sekolah ini juga telah mewakili Malaysia dalam perkhemahan Pengakap Jamboree sempadan Malaysia-Thailand 2019 selama 7 Hari 6 Malam.</p>
+<p>Dalam bidang sukan pula,sekolah ini telah melahirkan 2 orang pelajar yang telah mewakili negeri dalam SUKMA (Sukan Malaysia) 2018,antaranya Abdul Azim dalam sukan Berbasikal dan Nur Airina Syahira dalam sukan Memanah.Pasukan memanah sekolah ini juga banyak menyumbang pingat dalam MSSD dan SUKSES (Sukan Selangor).Sebagai contoh,Hulu Langat telah meraih 1 Emas,1 Perak dan 1 Gangsa yang telah diraih oleh pelajar sekolah ini sendiri.</p>
+<p>Sekolah ini juga menjadi Host School sejak tahun 2014 kepada Program Pertukaran Pelajar Antarabangsa (AFS Antarabudaya) yang mendapat sokongan padu KPM (Kementerian Pendidikan Malaysia) serta Ketua Pengarah SBP (Sekolah Berasrama Penuh) ,En.Aidi bin Jantan.Sekolah ini telah menerima pelajar yang berusia 15 hingga 17 tahun dari negara Jepun,Itali,Austria,Jerman,Sepanyol.Program AFS ini adalah penting sebagai wadah untuk menghubung manusia,berkongsi kebudayaan untuk membina persefahaman bagi membina dunia yang lebih aman.AFS di SMK Bandar Seri Putra di bawah seliaan GPKHEM bersama Unit Kaunseling SMKBSP dibantu oleh Bangi President Chapter, Sukarelawan AFS Berdaftar,Hosf Family, yang sentiasa proaktif dalam merealisasikan objektif organisasi AFS Malaysia yang jelas iaitu Connecting People,Sharing Culture. Jangan lupa subscribe kat Pn Norma! Dia ada di YouTube! Cikgu Nizar hensem lah!</p>
+<h2>Rumah Sukan</h2>
+<ul class="b">
+  <li><p>Harimau [Merah]</p></li>
+  <li><p>Seladang [Kuning]</p></li>
+  <li><p>Rajawali [Purple]</p></li>
+    <li><p>Kijang [Hijau]</p></li>
+  <li><p>Helang [Biru]</p></li>
+  <li><p>Kegelapan [Hitam]</p></li>
+</ul>
+<h2>Lecana Sekolah</h2>
+ <img src="SMKBSP.png" alt="Italian Trulli">
+<p>Rasional lambang lencana SMKBSP:</p>
+<ul class="b">
+  <li><p>Warna Merah: Semangat kental untuk mengejar ilmu pengetahuan</p></li>
+  <li><p>Warna Kuning: Kesetiaan dan perpaduan warga SMKBSP</p></li>
+  <li><p>Warna Hijau: Persekitaran sekolah yang sihat</p></li>
+    <li><p>Perisai: Keteguhan disiplin diri dengan lima prinsip rukunegara</p></li>
+  <li><p>Sepasang tangan menjulang bintang: Berusaha untuk mencapai kejayaan dengan Berilmu - Beramal - Berbakti</p></li>
+  <li><p>Buku: Ilmu yang dituntut</p></li>
+  <li><p>Lima Gelung: Sukan untuk kesihatan dan kecerdasan</p></li>
+</ul>
+
+  </article>
+</section>
+<footer>
+</footer>
+</body>
+</html>
